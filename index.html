@@ -41,9 +41,9 @@ h1{margin:0}h1 img{width:min(520px,84vw);margin-inline:auto}
 .lista{font-weight:800;font-size:20px;margin-top:14px;max-width:46em}
 /* herois */
 .herois{background:#5b2f8a;color:var(--creme);padding:64px 0 72px}
-.quatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px;margin-top:30px}
-.quatro img{height:230px;width:auto;max-width:100%;object-fit:contain;object-position:50% 100%}
-.quatro h3{font-size:23px;color:var(--ouro);margin:14px 0 6px}
+.elenco{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 16px;margin-top:30px}
+.elenco img{height:190px;width:auto;max-width:100%;object-fit:contain;object-position:50% 100%}
+.elenco h3{font-size:18px;line-height:1.15;color:var(--ouro);margin:12px 0 4px}.elenco p{margin:0;font-size:15px;line-height:1.35}
 /* numeros */
 .mais{background:#0c857c;color:#fff;border-top:var(--linha);padding:64px 0}
 .mais dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin:26px 0 0}
@@ -52,7 +52,7 @@ h1{margin:0}h1 img{width:min(520px,84vw);margin-inline:auto}
 footer{background:var(--vinho);color:var(--creme);padding:34px 0 40px}
 footer .meio{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
 footer a{color:var(--ouro);font-weight:800;padding:10px 0}footer span{margin-right:auto}
-@media(max-width:760px){.quatro,.mais dl{grid-template-columns:repeat(2,minmax(0,1fr))}.quatro img{height:180px}.mundos,.herois,.mais{padding-block:48px}}
+@media(max-width:760px){.mais dl{grid-template-columns:repeat(2,minmax(0,1fr))}.elenco{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 10px}.elenco img{height:132px}.elenco h3{font-size:14px}.elenco p{font-size:14px}.mundos,.herois,.mais{padding-block:48px}}
 </style>
 </head>
 <body>
@@ -76,15 +76,30 @@ footer a{color:var(--ouro);font-weight:800;padding:10px 0}footer span{margin-rig
 </ul>
 </section>
 <section class="herois"><div class="meio"><h2>Escolha quem vai para a briga</h2>
-<div class="quatro">
-<article><img src="img/ze.webp" width="390" height="420" loading="lazy" alt=""><h3>Zé Vaqueiro</h3><p>Bom de estilingue. Na Pedreira, atira pedras para todos os lados.</p></article>
-<article><img src="img/maria.webp" width="314" height="420" loading="lazy" alt=""><h3>Maria Lâmina</h3><p>A mais rápida. Na Ciranda, gira com as lâminas e ninguém encosta nela.</p></article>
-<article><img src="img/tonho.webp" width="306" height="420" loading="lazy" alt=""><h3>Mestre Tonho</h3><p>O mais resistente. No Forró, a horda para de lutar para dançar.</p></article>
-<article><img src="img/rosa.webp" width="397" height="420" loading="lazy" alt=""><h3>Rosa Trovão</h3><p>Manda nos raios. No Temporal, doze caem de uma vez.</p></article>
+<p class="lista">São 18 personagens, dois de cada mundo. Cada um começa com uma arma e tem uma técnica só dele.</p>
+<div class="elenco">
+<article><img src="img/ze.webp" width="390" height="420" loading="lazy" alt=""><h3>Zé Vaqueiro</h3><p>Caatinga<br>Técnica: Pedreira</p></article>
+<article><img src="img/maria.webp" width="314" height="420" loading="lazy" alt=""><h3>Maria Lâmina</h3><p>Caatinga<br>Técnica: Ciranda</p></article>
+<article><img src="img/quiteria.webp" width="334" height="420" loading="lazy" alt=""><h3>Vó Quitéria</h3><p>Assombração<br>Técnica: Assombro</p></article>
+<article><img src="img/rosa.webp" width="397" height="420" loading="lazy" alt=""><h3>Rosa Trovão</h3><p>Assombração<br>Técnica: Temporal</p></article>
+<article><img src="img/jurema.webp" width="276" height="420" loading="lazy" alt=""><h3>Jurema Flor</h3><p>Brejo<br>Técnica: Espinheiro</p></article>
+<article><img src="img/chico.webp" width="394" height="420" loading="lazy" alt=""><h3>Chico do Brejo</h3><p>Brejo<br>Técnica: Tarrafa</p></article>
+<article><img src="img/nina.webp" width="276" height="420" loading="lazy" alt=""><h3>Nina Maré</h3><p>Praia<br>Técnica: Onda Gigante</p></article>
+<article><img src="img/tonho.webp" width="306" height="420" loading="lazy" alt=""><h3>Mestre Tonho</h3><p>Praia<br>Técnica: Forró</p></article>
+<article><img src="img/bento.webp" width="328" height="420" loading="lazy" alt=""><h3>Capitão Bento</h3><p>Mar Aberto<br>Técnica: Arpoada</p></article>
+<article><img src="img/marisa.webp" width="296" height="420" loading="lazy" alt=""><h3>Marisa Âncora</h3><p>Mar Aberto<br>Técnica: Turbilhão</p></article>
+<article><img src="img/zara.webp" width="358" height="420" loading="lazy" alt=""><h3>Zara das Dunas</h3><p>Dunas<br>Técnica: Dança da Areia</p></article>
+<article><img src="img/duque.webp" width="336" height="420" loading="lazy" alt=""><h3>Duque Solar</h3><p>Dunas<br>Técnica: Sol do Meio-dia</p></article>
+<article><img src="img/tiao.webp" width="362" height="420" loading="lazy" alt=""><h3>Tião Picareta</h3><p>Terra Funda<br>Técnica: Dinamite</p></article>
+<article><img src="img/lia.webp" width="296" height="420" loading="lazy" alt=""><h3>Lia Escavadeira</h3><p>Terra Funda<br>Técnica: Achado</p></article>
+<article><img src="img/bruna.webp" width="324" height="420" loading="lazy" alt=""><h3>Bruna Nevasca</h3><p>Serra Nevada<br>Técnica: Nevasca</p></article>
+<article><img src="img/olavo.webp" width="423" height="420" loading="lazy" alt=""><h3>Olavo Marreta</h3><p>Serra Nevada<br>Técnica: Avalanche</p></article>
+<article><img src="img/brasa.webp" width="373" height="420" loading="lazy" alt=""><h3>Brasa Ferreiro</h3><p>Fim do Mundo<br>Técnica: Erupção</p></article>
+<article><img src="img/cinza.webp" width="359" height="420" loading="lazy" alt=""><h3>Cinza Ceifeira</h3><p>Fim do Mundo<br>Técnica: Colheita</p></article>
 </div></div></section>
 <section class="mais"><div class="meio"><h2>Cada partida sai diferente</h2>
 <dl><div><dt>36</dt><dd>relíquias para combinar</dd></div><div><dt>13</dt><dd>eventos que mudam a batalha</dd></div><div><dt>8</dt><dd>mascotes, do caramelo ao vaga-lume</dd></div><div><dt>7</dt><dd>modos extras, com desafio do dia</dd></div></dl></div></section>
 </main>
-<footer><div class="meio"><span>Sertão em Fúria · © 2026 The Games Kings</span><a href="politica-de-privacidade.html">Política de privacidade</a><a href="excluir-conta.html">Excluir conta</a></div></footer>
+<footer><div class="meio"><span>Sertão em Fúria · © 2026 The Games Kings</span><a href="politica-de-privacidade.html">Política de privacidade</a><a href="excluir-conta.html">Excluir conta</a><a href="mailto:contato@sertaoemfuria.com.br">contato@sertaoemfuria.com.br</a></div></footer>
 </body>
 </html>
